@@ -23,6 +23,7 @@ jobs:
           rm tools.zip
           yes | $HOME/android-sdk/cmdline-tools/latest/bin/sdkmanager --licenses >/dev/null
           $HOME/android-sdk/cmdline-tools/latest/bin/sdkmanager "platform-tools" "platforms;android-34" "build-tools;34.0.0" >/dev/null
+          echo "sdk.dir=$HOME/android-sdk" > $GITHUB_WORKSPACE/local.properties
       - name: Build
         run: |
           gradle wrapper --gradle-version 8.7
