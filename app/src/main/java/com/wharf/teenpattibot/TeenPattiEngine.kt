@@ -1,6 +1,6 @@
 package com.wharf.teenpattibot
 
-enum class HandRank(val label: String) {
+enum class HandRank {
     TRAIL, PURE_SEQ, SEQ, COLOUR, PAIR, HIGH
 }
 
