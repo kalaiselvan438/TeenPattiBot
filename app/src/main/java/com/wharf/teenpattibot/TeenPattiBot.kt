@@ -7,8 +7,7 @@ import android.view.accessibility.AccessibilityNodeInfo
 import kotlin.random.Random
 
 class TeenPattiBot : AccessibilityService() {
-
-    private val pkg = "com.yono.game"
+private val pkg = "com.teenpatti.hd.gold"
     private val engine = TeenPattiEngine()
     private var lastAction = 0L
 
